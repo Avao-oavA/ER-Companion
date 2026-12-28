@@ -1,22 +1,63 @@
 # ER Companion
 
-An unofficial **Elden Ring** launcher for Windows x64. Configure Seamless Co-op, organize a private party, and check whether DLSS and Frame Generation are working during play.
+**ER Companion is a Windows launcher for Elden Ring players who want to set up private co-op or troubleshoot graphics performance.** Use it to compare game and mod versions with friends, configure co-op difficulty, and check whether DLSS and Frame Generation are active during offline play.
 
-## Download
+[**Download 4.0.0 Preview for Windows x64**](https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/ER-Companion-4.0.0-Preview-x64-Setup.zip) · [Release notes](https://github.com/Avao-oavA/ER-Companion/releases/tag/v4.0.0-preview) · [SHA-256](https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/SHA256SUMS.txt) · [All releases](https://github.com/Avao-oavA/ER-Companion/releases)
 
-[**Get ER Companion 4.0.0 Preview**](https://github.com/Avao-oavA/ER-Companion/releases/tag/v4.0.0-preview) · [All releases](https://github.com/Avao-oavA/ER-Companion/releases)
+## What can I do with it?
 
-Under **Assets**, choose `ER-Companion-4.0.0-Preview-x64-Setup.zip`. The source archives contain the repository documentation only. Verify the download against `SHA256SUMS.txt`, back up your saves, and close any previous version. Extract the ZIP, read `README.txt`, and run the installer.
+| Goal | How to use ER Companion |
+| --- | --- |
+| Play together in the same world | Choose Seamless Co-op under Steam game launch. Compare game builds and mod versions, agree on difficulty, then launch. Each player needs a licensed copy of the game and must stay signed in to Steam. |
+| Organize a private party | Choose Direct LAN to form a party of up to six people over a trusted LAN or private VPN. Lock the lobby, check readiness and start a countdown. Keep the `LAN4-` invitation private. |
+| Tune offline graphics | Set a frame rate limit and choose DLSS, Reflex and Frame Generation options for supported hardware. Follow the graphics add-on author's offline-only guidance. |
+| Investigate low frame rates | Use Diagnostics to check plug-in events. Compare the same route with Frame Generation off and at 2×, keeping the other settings unchanged. |
 
-## Choose a connection mode
+> **Direct LAN is a lobby.** It can run without Steam, but it cannot put players in the same game world or synchronize combat, quests or saves. Shared-world play requires Steam and Seamless Co-op.
 
-| Goal | Mode | Requirements |
+## Getting started
+
+1. Use Windows 10 or 11 x64 with .NET Framework 4.7.2 or later and Microsoft Edge WebView2 Evergreen. Launch Elden Ring once to create the graphics settings, then exit the game.
+2. Back up your saves and close older versions of ER Companion. Download `ER-Companion-4.0.0-Preview-x64-Setup.zip` under **Assets** and compare its SHA-256 with `SHA256SUMS.txt`. GitHub's source archives contain the repository documentation only.
+3. Extract the ZIP, read `README.txt` and run `ER-Companion-Setup-4.0.0-Preview-x64.exe`. Open ER Companion from Start and select `eldenring.exe` if prompted.
+
+**Preview status.** The installer is unsigned. Testing so far covers simulated devices and local processes. In-game performance on physical GPUs and co-op between separate Windows PCs remain unverified. Keep modded sessions away from official matchmaking.
+
+## Third-party credits and licenses
+
+Thank you to the developers and contributors whose work makes these features possible. The links below lead to the original projects and their terms. ER Companion downloads the following tools on demand when you select the corresponding features.
+
+| Project | Developer | Role in ER Companion | License or permissions |
+| --- | --- | --- | --- |
+| [Seamless Co-op](https://www.nexusmods.com/eldenring/mods/510) | Yui | Shared-world multiplayer | [Author's permissions](https://www.nexusmods.com/eldenring/mods/510) · [2.0.3 download mirror](https://github.com/yuiamoroll/EldenRingSeamlessCoopRelease/releases/tag/v2.0.3) |
+| [ModEngine 3 (me3) 0.14.0](https://github.com/garyttierney/me3/tree/v0.14.0) | Gary Tierney and contributors | Loads selected mod profiles | [MIT / Apache-2.0](https://github.com/garyttierney/me3/tree/v0.14.0#license) for code. The logo is excluded. |
+| [UnlockTheFps 0.4.4](https://github.com/YmdElfDev/EldenRing-UnlockTheFps/tree/v0.4.4) | YmdElf (Luna) · YmdElfDev | Adjusts the frame rate limit | [GPL-3.0-only](https://github.com/YmdElfDev/EldenRing-UnlockTheFps/blob/v0.4.4/LICENSE.md) · [Third-party notices](https://github.com/YmdElfDev/EldenRing-UnlockTheFps/blob/v0.4.4/THIRD_PARTY_NOTICES.md) |
+| [EldenRingDLSS 0.4.7](https://github.com/masonpetrosky/EldenRingDLSS/tree/v0.4.7) | Mason Petrosky | Adds DLSS, Frame Generation and Reflex for offline play | [MIT](https://github.com/masonpetrosky/EldenRingDLSS/blob/v0.4.7/LICENSE) for the add-on's own code · [SDK and library terms](https://github.com/masonpetrosky/EldenRingDLSS/tree/v0.4.7#credits-and-licenses) |
+| [ReShade 6.9.1](https://reshade.me/) | Patrick Mours (crosire) and contributors | Hosts graphics add-ons | [BSD-3-Clause](https://github.com/crosire/reshade/blob/main/LICENSE.md) |
+| [PresentMon 2.6.1](https://github.com/GameTechDev/PresentMon/tree/v2.6.1) | Intel and the PresentMon contributors | Captures frame timing for optional performance comparisons | [MIT](https://github.com/GameTechDev/PresentMon/blob/v2.6.1/LICENSE.txt) · [Third-party notices](https://github.com/GameTechDev/PresentMon/blob/v2.6.1/THIRD_PARTY.txt) |
+
+**Seamless Co-op localization.** ER Companion includes adaptations of Yui's co-op item names and descriptions. The mod's DLL and launcher are downloaded separately. Permission to redistribute the adapted text has not been verified. Please consult the author's permissions before reusing it.
+
+**NVIDIA components.** [Streamline](https://github.com/NVIDIA-RTX/Streamline) provides the interfaces used by the graphics add-on. Its [source license](https://github.com/NVIDIA-RTX/Streamline/blob/main/license.txt) does not cover all SDK components. NVIDIA's separate terms for DLSS, Frame Generation and Reflex accompany the upstream packages.
+
+### Included components and installer
+
+The ZIP contains `README.txt`. The following paths are relative to the ER Companion installation folder.
+
+| Component and contributors | What ships with the preview | License and notice files |
 | --- | --- | --- |
-| Play together in the same world | Seamless Co-op | Each player must sign in to Steam and stay online. |
-| Coordinate a party of up to six players | Direct LAN | Use a trusted LAN or private VPN. Steam is optional for the party lobby. |
+| [CPython 3.14.11](https://www.python.org/) · Python Software Foundation and contributors | Embedded Python runtime | [PSF License Agreement and third-party terms](https://docs.python.org/3.14/license.html) · `App/Runtime/LICENSE.txt` |
+| [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) · Microsoft | SDK libraries and loader for the launcher's interface. The Evergreen Runtime is a separate prerequisite. | `App/Licenses/WebView2-LICENSE.txt` and `WebView2-NOTICE.txt` in the same folder |
+| [ReShade API](https://github.com/crosire/reshade) · Patrick Mours | Add-on API material in ER Companion View | BSD-3-Clause · `App/Licenses/ReShade-LICENSE.md` |
+| [Dear ImGui](https://github.com/ocornut/imgui) · Omar Cornut and contributors | Interface material in ER Companion View | [MIT](https://github.com/ocornut/imgui/blob/master/LICENSE.txt) · `App/Licenses/ImGui-LICENSE.txt` |
 
-Direct LAN supports invites, ready checks, and reconnection. It does not synchronize characters, combat, or saves in a shared world. Keep your party invitation private.
+The embedded runtime also uses [OpenSSL](https://github.com/openssl/openssl/blob/openssl-3.5/LICENSE.txt), [SQLite](https://sqlite.org/copyright.html), [libffi](https://github.com/libffi/libffi/blob/master/LICENSE), [LibTomMath](https://github.com/libtom/libtommath/blob/develop/LICENSE) and Microsoft runtime libraries. The Windows installer was built with [NSIS 3.08](https://nsis.sourceforge.io/License). The NSIS project documents separate terms for its compression modules.
 
-## Preview status
+### Optional integrations
 
-The installer is unsigned. Cross-PC gameplay and performance on physical GPUs have yet to be verified. Some optional components download on first use. See the release notes for details and the bundled README for third-party credits and licenses.
+- **[ermod-engine public interfaces](https://github.com/Benehiko/elden-ring-mods)** by Alano Terblanche (Benehiko) and contributors. The included Lua observer uses the public interface documentation. The upstream project's [Apache-2.0 license](https://github.com/Benehiko/elden-ring-mods/blob/main/LICENSE) and [notice](https://github.com/Benehiko/elden-ring-mods/blob/main/NOTICE) cover the public project materials only. The engine is separate. See `Optional/README.txt`, `App/Licenses/ermod-public-LICENSE.txt` and `App/Licenses/ermod-public-NOTICE.txt`.
+- **[GPC-Upscaler for Elden Ring](https://www.nexusmods.com/eldenring/mods/11858)** by GPC-Surgeon. ER Companion can detect an existing installation. Obtain it separately under the author's proprietary terms.
+
+### Disclaimer
+
+ER Companion is an unofficial, noncommercial community project. It is independent of FromSoftware, Bandai Namco, Valve, NVIDIA and the projects credited above. These credits do not imply sponsorship or endorsement. Each owner retains the rights to their work and trademarks. The licenses listed here apply to the corresponding components. They grant no rights to Elden Ring game assets or to unrelated third-party content.
