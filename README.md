@@ -1,27 +1,44 @@
-# ER Companion
+<p align="center">
+  <img src="./er-companion.png" alt="ER Companion — Unofficial Elden Ring launcher for co-op, graphics and diagnostics" width="100%">
+</p>
 
-**ER Companion is a Windows launcher for Elden Ring players who want to set up private co-op or troubleshoot graphics performance.** Use it to compare game and mod versions with friends, configure co-op difficulty, and check whether DLSS and Frame Generation are active during offline play.
+<p align="center">
+  <strong>ER Companion is an unofficial Elden Ring mod launcher for Windows x64.</strong><br>
+  Set up Seamless Co-op with friends, tune offline graphics and check whether NVIDIA DLSS and Frame Generation are working.
+</p>
 
-[**Download 4.0.0 Preview for Windows x64**](https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/ER-Companion-4.0.0-Preview-x64-Setup.zip) · [Release notes](https://github.com/Avao-oavA/ER-Companion/releases/tag/v4.0.0-preview) · [SHA-256](https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/SHA256SUMS.txt) · [All releases](https://github.com/Avao-oavA/ER-Companion/releases)
+<p align="center">
+  <a href="https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/ER-Companion-4.0.0-Preview-x64-Setup.zip"><img src="./download-preview.png" width="360" alt="Download ER Companion 4.0.0 Preview for Windows x64"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/ER-Companion-4.0.0-Preview-x64-Setup.zip">Installer ZIP · 10.5 MiB</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Avao-oavA/ER-Companion/releases/tag/v4.0.0-preview">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Avao-oavA/ER-Companion/releases/download/v4.0.0-preview/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Avao-oavA/ER-Companion/releases">All releases</a>
+</p>
+
+> [!IMPORTANT]
+> **Want to play in the same world?** Each player needs a licensed copy of Elden Ring, an online Steam session and Seamless Co-op. **Direct LAN** lets up to six people organize a party without Steam. It does not synchronize the game world, combat, quests or saves.
 
 ## What can I do with it?
 
-| Goal | How to use ER Companion |
+| Goal | How ER Companion helps |
 | --- | --- |
-| Play together in the same world | Choose Seamless Co-op under Steam game launch. Compare game builds and mod versions, agree on difficulty, then launch. Each player needs a licensed copy of the game and must stay signed in to Steam. |
-| Organize a private party | Choose Direct LAN to form a party of up to six people over a trusted LAN or private VPN. Lock the lobby, check readiness and start a countdown. Keep the `LAN4-` invitation private. |
-| Tune offline graphics | Set a frame rate limit and choose DLSS, Reflex and Frame Generation options for supported hardware. Follow the graphics add-on author's offline-only guidance. |
-| Investigate low frame rates | Use Diagnostics to check plug-in events. Compare the same route with Frame Generation off and at 2×, keeping the other settings unchanged. |
-
-> **Direct LAN is a lobby.** It can run without Steam, but it cannot put players in the same game world or synchronize combat, quests or saves. Shared-world play requires Steam and Seamless Co-op.
+| **Start a Seamless Co-op session** | Compare game builds and mod versions, agree on difficulty and launch the game through Steam. |
+| **Organize a Direct LAN party** | Share a private `LAN4-` invite over a trusted LAN or VPN. Lock the lobby, reconnect after a drop and start a ready countdown. |
+| **Tune offline graphics** | Manage mod profiles with ModEngine 3, adjust the FPS limit with UnlockTheFps and configure DLSS, Reflex and Frame Generation on supported hardware. |
+| **Diagnose low FPS** | Check graphics plug-in events and compare frame times with Frame Generation off and at 2×. Use the same route and settings for both runs. |
 
 ## Getting started
 
-1. Use Windows 10 or 11 x64 with .NET Framework 4.7.2 or later and Microsoft Edge WebView2 Evergreen. Launch Elden Ring once to create the graphics settings, then exit the game.
-2. Back up your saves and close older versions of ER Companion. Download `ER-Companion-4.0.0-Preview-x64-Setup.zip` under **Assets** and compare its SHA-256 with `SHA256SUMS.txt`. GitHub's source archives contain the repository documentation only.
-3. Extract the ZIP, read `README.txt` and run `ER-Companion-Setup-4.0.0-Preview-x64.exe`. Open ER Companion from Start and select `eldenring.exe` if prompted.
+**Requirements** · Windows 10 or 11 x64, .NET Framework 4.7.2 or later, and Microsoft Edge WebView2 Evergreen. Some features download third-party tools on first use.
 
-**Preview status.** The installer is unsigned. Testing so far covers simulated devices and local processes. In-game performance on physical GPUs and co-op between separate Windows PCs remain unverified. Keep modded sessions away from official matchmaking.
+1. **Prepare the game.** Run Elden Ring once to create its graphics settings, then exit. Back up your saves and close any older copy of ER Companion.
+2. **Verify the installer.** Download `ER-Companion-4.0.0-Preview-x64-Setup.zip` and compare its SHA-256 with `SHA256SUMS.txt`. GitHub's automatic source archives do not contain the installer.
+3. **Install and launch.** Extract the ZIP, read `README.txt` and run `ER-Companion-Setup-4.0.0-Preview-x64.exe`. Open ER Companion from Start and select `eldenring.exe` if prompted.
+
+**Preview status** · The installer is unsigned. Tests so far cover simulated devices and local processes. In-game performance on physical GPUs and co-op between separate Windows PCs remain unverified. Use the graphics add-on offline only and keep modded sessions away from official matchmaking.
 
 ## Third-party credits and licenses
 
